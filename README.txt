@@ -1,4 +1,4 @@
-CHE-226 Fluid Mechanics Project
+CHE-226 Programming and Data Science Project
 ===============================
 
 This repository contains the Python project for our CHE-226 Programming and Data Science course (Section ChE 18B). We built a compiled colab notebook that handles tank hydraulics, Darcy friction factor calculations, head loss, pump operating points, and pipe sizing based on material quality and cost.
